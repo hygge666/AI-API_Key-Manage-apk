@@ -21,7 +21,7 @@
 - 记录每次调用与检测的日志、状态码、耗时与响应摘要
 - 导出 / 导入 JSON 备份
 
-整个安装包仅 **1078,27 字节（约 105.3KB）**，使用 Android 系统自带 WebView 承载纯原生 H5 界面，**无任何第三方 SDK、无分析埋点、无 CDN 依赖**。
+整个安装包仅 **107,825 字节（约 105.3 KB）**，使用 Android 系统自带 WebView 承载纯原生 H5 界面，**无任何第三方 SDK、无分析埋点、无 CDN 依赖**。
 
 ## 功能特性
 
@@ -111,15 +111,17 @@ AI密钥管家 (com.apikeymgr.app)
 
 ### 安装
 
-1. 下载最新 `AI密钥管家-v1.4.apk`
+1. 下载最新 [AI-Key-Manager-v1.4.apk](https://github.com/hygge666/AI-API_Key-Manage-apk/releases/download/V1/AI-Key-Manager-v1.4.apk)
 2. 在手机上允许「安装未知来源应用」
 3. 安装并打开，首次启动会载入 9 条**示例密钥**用于演示（示例数据全部本地模拟，不会发出任何真实请求）
 
 或使用 adb：
 
 ```bash
-adb install AI密钥管家-v1.4.apk
+adb install AI-Key-Manager-v1.4.apk
 ```
+
+> 完整发布资源（APK 安装包与 `AI-Key-Manager-v1.0.zip` 文件归档）见 [Releases · V1](https://github.com/hygge666/AI-API_Key-Manage-apk/releases/tag/V1)。
 
 ### 快速上手
 
