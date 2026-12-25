@@ -1,0 +1,50 @@
+Signature-Version: 1.0
+Created-By: Android Gradle 8.0.2
+SHA-256-Digest-Manifest: ARQowfj57iD8wHrSX+7exCvX+qejgq8RO7N2pE9r+CM=
+X-Android-APK-Signed: 2,3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: q6+4rZaSvUL0w31XwqMPcCmuLBAL+j0fguOO1tDRvjc=
+
+Name: assets/www/app.css
+SHA-256-Digest: SB4MsbzA2nAJA6B19a5uiBFvhlxpjBUH+SnISIPgxzo=
+
+Name: assets/www/app.js
+SHA-256-Digest: ntqOVTl9DE4GsuWWhBlltnyWTI972PZ56za1JCZ7x2c=
+
+Name: assets/www/icons/icon-192.png
+SHA-256-Digest: iaJiKC4xTY/r+9bXV47+Darm620HiF/PEMia5U0efuc=
+
+Name: assets/www/icons/icon-512.png
+SHA-256-Digest: znqi6rcztUkMq3aJjMaCcg2c61PgQQ2KZ7kSbZA1fuA=
+
+Name: assets/www/icons/icon.svg
+SHA-256-Digest: HE736grKwv0x47gwsS+3K4WrmGa9q3JxtS9Z6SpzfZU=
+
+Name: assets/www/index.html
+SHA-256-Digest: zR4p5DxGQBqygC06eBUxqPt405A1I2gvnXJJebrHS3Q=
+
+Name: assets/www/manifest.webmanifest
+SHA-256-Digest: zyhhe3wbi5PHS9TpWt4xQxY4Z/h4v5qwKnt1DBibdl0=
+
+Name: classes.dex
+SHA-256-Digest: KwJo5ORZ7nLmQP2LrVVkCnE12wby8XcIitLoG0jgDEo=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: Xr3z9Ug0WajZrucjLDeGbLGtbQxpOUqsJmfS7VOo5dg=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: K0RFgg0p+NiPp7mWcS3AGr2Wat8+ySAWTSRiNg5LGyo=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: 5ks4AJmDzxLVcyJEI4Yic+rGZow/jlwq7YMEWKGPEkw=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: rLDDW1vRS2fNCF0buYPj2h/aERV4DQCJIEdcXZxd1Vg=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: sXkMgQqePN9elgG4rqlfTq4rjwEXoyYJ+V8TC0OwRmk=
+
+Name: resources.arsc
+SHA-256-Digest: SoGd6A/PoaBwCYNwLa9DMWXTBcBQ2PE+XQGtsI7mOxc=
+

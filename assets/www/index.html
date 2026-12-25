@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#eef4ff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="密钥管家">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<title>密钥管家 · 移动端 API-Key 管理</title>
+<link rel="stylesheet" href="app.css?v=20261225c">
+</head>
+<body>
+<div id="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+
+<div id="app">
+  <header id="head">
+    <div class="titles">
+      <h1 id="title">API 密钥</h1>
+      <p id="subtitle">本地加密 · 正在加载…</p>
+    </div>
+    <button id="topAction" class="topact" data-act="action" hidden></button>
+  </header>
+
+  <main id="main">
+    <div id="pager">
+      <section class="page" id="pgKeys"></section>
+      <section class="page" id="pgDash"></section>
+      <section class="page" id="pgLogs"></section>
+    </div>
+    <div id="detail" hidden></div>
+  </main>
+</div>
+
+<nav id="tabs" aria-label="主导航">
+  <span class="pill" id="pill" aria-hidden="true"></span>
+  <button class="tab" data-tab="keys" aria-selected="true">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.2" cy="14.5" r="3.8"/><path d="M11.2 12.2L20 3.4M16.4 7l2.4 2.4M14.2 9.2l2.2 2.2"/></svg>
+    <span>密钥</span>
+  </button>
+  <button class="tab" data-tab="dash" aria-selected="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="12" width="4" height="8" rx="1.6"/><rect x="10" y="7" width="4" height="13" rx="1.6"/><rect x="16" y="4" width="4" height="16" rx="1.6"/></svg>
+    <span>仪表盘</span>
+  </button>
+  <button class="tab" data-tab="logs" aria-selected="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    <span>日志</span>
+  </button>
+</nav>
+
+<div id="sheetMask" class="mask"><div id="sheet" class="sheet"></div></div>
+<div id="backupTip" class="backup-tip" hidden>
+  <button class="bt-main" data-act="export" aria-label="导出备份">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></svg>
+    导出备份
+  </button>
+  <button class="bt-close" data-act="dismiss-tip" aria-label="不再提示">×</button>
+</div>
+<div id="toast"></div>
+<div id="errbar"></div>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+
+<script src="app.js?v=20261225c"></script>
+</body>
+</html>

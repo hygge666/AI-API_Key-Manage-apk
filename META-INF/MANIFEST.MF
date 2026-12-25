@@ -1,0 +1,49 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.0.2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: PKibc0qdtu++XnQyvGBo2VTwzVuLacDzKhMPvTjeNGc=
+
+Name: assets/www/app.css
+SHA-256-Digest: Ewnst4tMy16L3bk6SCzt7u83d+Y4j2133z7YDEMwe7I=
+
+Name: assets/www/app.js
+SHA-256-Digest: 7zWqBem0unfinHTdROD8/MGbWeaDPVahhgfhdAAXv2A=
+
+Name: assets/www/icons/icon-192.png
+SHA-256-Digest: 4pCQtoARhluNqM7LATi0TSapWbEJCfJMoQPwGNLw2cc=
+
+Name: assets/www/icons/icon-512.png
+SHA-256-Digest: 5V3G6nJUrBgW2YxBBreajtDZ3QazKdXfJ5gVWYml804=
+
+Name: assets/www/icons/icon.svg
+SHA-256-Digest: 8UrgRvSP1G8dSRidDrDHgHU4FvSk2oY2EjBNCNrLOHA=
+
+Name: assets/www/index.html
+SHA-256-Digest: WqfPEs+hfYMWu1v3QVv/mGOK7k6RycebxRXDeoTiXGc=
+
+Name: assets/www/manifest.webmanifest
+SHA-256-Digest: KPKQfkMOlfnMwotyRQspBoAfg9U4CebQ6h6VCxoMxi8=
+
+Name: classes.dex
+SHA-256-Digest: uZok7bLSz3FwP7Cw/gV3dqQbp78yWAz8iaeOLhy+ecI=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: Q+8PDSFo7+I8lXdaMfxw0Vm06KnSaW+GRWLFgqcU7L8=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: sj/qIxZs28crgcwgl58BbhnDFsG1FhcZ+K2OhhR3cBU=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: +IAKewnRJrqplcqylQqDCSb2mxLb6eCstJ76M3DW6fA=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: TfG/GALHkJHzrELqyCk1wnfmrm5w5960R7G1gLziaHA=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: J+y0izAAx2jPhkWkH7lQxj4I5POf4/iMbtwDtGorQ74=
+
+Name: resources.arsc
+SHA-256-Digest: otmJPt35T4A9BXY7SoAFnZOARB8lr8+vErYDbTEfPA4=
+
